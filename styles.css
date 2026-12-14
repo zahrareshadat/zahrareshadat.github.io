@@ -32,17 +32,17 @@ section[id] { scroll-margin-block-start: 1rem; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner { min-height: 5rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem 2rem; }
-.wordmark, .site-footer a { font: 500 1.4rem/1.2 var(--display); text-decoration: none; }
+.wordmark { font: 500 1.4rem/1.2 var(--display); text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem clamp(.8rem, 2.3vw, 2.1rem); }
 nav a { padding-block: .45rem; color: var(--ink); font-size: .94rem; font-weight: 600; text-decoration: none; }
-nav a:hover { text-decoration: underline; }
+nav a[aria-current="page"], nav a:hover { text-decoration: underline; }
 
 .hero {
   display: grid;
   align-items: center;
-  min-height: clamp(32rem, 45vw, 42rem);
+  min-height: clamp(16rem, 29vw, 22rem);
   margin-block: 1.5rem 2rem;
-  padding: clamp(2.8rem, 6vw, 6rem);
+  padding: clamp(1.5rem, 4vw, 3.75rem);
   background-color: var(--ivory);
   background-image: linear-gradient(90deg, rgba(250,248,243,.74), rgba(250,248,243,.38) 35%, transparent 64%), url("assets/butterfly-attractor.png");
   background-position: center;
@@ -50,36 +50,33 @@ nav a:hover { text-decoration: underline; }
   border: 1px solid #e5dfd4;
 }
 
-.hero-copy { max-width: 32rem; }
-.eyebrow { margin: 0 0 1.3rem; color: var(--green); font-size: .875rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
+.hero-copy { max-width: 29rem; }
+.hero-copy p { margin: .85rem 0 0; max-width: 44ch; }
 h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 500; }
 h1, h2 { letter-spacing: -.035em; }
-.hero h1 { font-size: clamp(4.5rem, 8.3vw, 8rem); line-height: .88; }
-.hero-field { margin: 1.9rem 0 .45rem; font-family: var(--display); font-size: clamp(1.25rem, 2vw, 1.55rem); }
-.hero-affiliation { margin: 0; color: var(--secondary); }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.3rem; margin-top: 1.8rem; }
+.hero h1 { font-size: clamp(1.8rem, 3.45vw, 2.45rem); line-height: 1.15; }
 .button { display: inline-block; padding: .66rem 1.05rem; background: var(--green); color: var(--ivory); font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--ink); }
 .text-link, .links a { font-weight: 650; }
 
-.band { padding-block: clamp(2.8rem, 6vw, 5rem); }
+.band { padding-block: clamp(2rem, 4vw, 3.25rem); }
 .band-sage { background: var(--sage); }
 .band-rose { background: var(--rose); }
-.section { padding-block: clamp(3rem, 7vw, 6rem); }
+.section { padding-block: clamp(2rem, 4vw, 3.25rem); }
 .split { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); gap: 1.5rem clamp(2rem, 8vw, 7rem); }
-h2 { font-size: clamp(2.65rem, 5.3vw, 4.65rem); line-height: 1.05; }
-h3 { font-size: clamp(1.24rem, 2.3vw, 1.72rem); line-height: 1.23; }
+h1 { font-size: clamp(1.65rem, 2.7vw, 2.15rem); line-height: 1.2; }
+h3 { font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.23; }
 .section-intro { max-width: 26rem; margin: 1rem 0 0; }
 .research-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--muted-sage); }
 .research-list li { padding: .62rem 0; border-bottom: 1px solid var(--muted-sage); }
 
 .publication-list { border-top: 1px solid var(--muted-sage); }
-#publications h2 { margin-bottom: 1.8rem; }
+#publications h1 { margin-bottom: 1.8rem; }
 .publication {
   display: grid;
   grid-template-columns: minmax(7.5rem, .27fr) minmax(0, 1fr);
   gap: .5rem clamp(1rem, 4vw, 3rem);
-  padding-block: 1.45rem;
+  padding-block: 1.1rem;
   border-bottom: 1px solid var(--line);
   scroll-margin-block-start: 1rem;
 }
@@ -106,16 +103,10 @@ h3 { font-size: clamp(1.24rem, 2.3vw, 1.72rem); line-height: 1.23; }
 address { font-style: normal; }
 address p { margin: .55rem 0 0; }
 .email { font-family: var(--display); font-size: clamp(1.25rem, 2.75vw, 1.9rem); overflow-wrap: anywhere; }
-.site-footer { padding-block: 1.6rem; }
-.paper-page .site-footer { margin-top: auto; border-top: 1px solid var(--line); }
 
 .paper { padding-block: clamp(3rem, 8vw, 6.25rem); }
-.paper .eyebrow { margin-top: 2.8rem; }
-.paper h1 { max-width: 18ch; font-size: clamp(2.5rem, 6vw, 5.4rem); line-height: 1.02; overflow-wrap: break-word; }
+.paper h1 { max-width: 30ch; margin-top: 1.25rem; overflow-wrap: break-word; }
 .paper-author { font-size: 1.2rem; margin: 1.25rem 0 1.85rem; }
-.paper-status { width: fit-content; padding: 1rem 1.35rem; background: var(--sage); border-left: 3px solid var(--muted-sage); }
-.paper-status p { margin: 0; }
-.paper-status p + p { margin-top: .4rem; }
 
 @media (max-width: 48rem) {
   .wrap { width: calc(100% - 2.5rem); }
@@ -129,15 +120,12 @@ address p { margin: .55rem 0 0; }
   nav { display: grid; width: 100%; grid-template-columns: repeat(3, max-content); column-gap: clamp(1.05rem, 6vw, 2.5rem); }
   .hero {
     min-height: 0;
-    padding: 1.5rem 1rem 9rem;
+    padding: 1.5rem 1rem 5rem;
     background-image: linear-gradient(180deg, var(--ivory) 0%, #faf8f3ee 58%, #faf8f300 100%), url("assets/butterfly-attractor.png");
     background-size: cover, auto 67%;
     background-position: center, 72% bottom;
     background-repeat: no-repeat;
   }
-  .hero h1 { font-size: clamp(3.35rem, 12vw, 4.4rem); }
-  .hero-field { margin-top: 1.2rem; }
-  .hero-affiliation { font-size: .94rem; }
   .publication { grid-template-columns: 1fr; }
   .pub-status { display: flex; flex-wrap: wrap; gap: .1rem .7rem; align-items: baseline; }
   .timeline div { grid-template-columns: 1fr; }
