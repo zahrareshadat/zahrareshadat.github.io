@@ -54,7 +54,7 @@ nav a[aria-current="page"], nav a:hover { text-decoration: underline; }
 .hero-copy p { margin: .85rem 0 0; max-width: 44ch; }
 h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 500; }
 h1, h2 { letter-spacing: -.035em; }
-.hero h1 { font-size: clamp(1.8rem, 3.45vw, 2.45rem); line-height: 1.15; }
+.hero-portrait { display: block; width: clamp(5rem, 12vw, 7rem); height: auto; border-radius: .3rem; }
 .button { display: inline-block; padding: .66rem 1.05rem; background: var(--green); color: var(--ivory); font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--ink); }
 .text-link, .links a { font-weight: 650; }
